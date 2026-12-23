@@ -60,4 +60,12 @@ settings export; it can hold private data.
 Turn on Advanced, then Appearance > Configure custom CSS. `yomitan/popup.css` goes in Popup CSS and
 `yomitan/popup-outer.css` in Popup outer CSS. The popup theme has to be dark.
 
+## MangaDex
+
+Signed in, open this link, then press Save theme. Keep Dark Reader off for the site.
+
+```
+https://mangadex.org?theme=AAMxLjEBAQIAA7zT3f8EGBUd_wUfGyb_BiokM_8HGhcf_wgqJDP_CTUvQ_8KIh4q_ws1L0P_DEA6Wv8NKiQz_w47NU7_D0lDZv8QLik6_xFAOlr_ElFKcP8TNS9D_xRJQ2b_FVxVff8WOzVO_xd_laj_GDUvQ_8ZQDpa_xovYuD_G0A6Wv8cKiQz_x0vYuD_HipWyf8fH0Wo_yA_VdT_IWumm_8iTqDZ_yOonH__JH-VqP8lmH-t_ybGu53_Jz9V1P8oOke4_ykuOpz_
+```
+
 Like the Reddit theme, these live inside the browser, so `sync` and `install` do not touch them.
