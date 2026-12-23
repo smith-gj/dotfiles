@@ -1,0 +1,139 @@
+/* Retro Dusk for old Reddit + RES night mode */
+:root {
+  --rd-bg: #1D1518; --rd-deep: #171013; --rd-card: #261B1F; --rd-hover: #33242A;
+  --rd-plum: #5A3A40; --rd-text: #DDD3BC; --rd-dim: #A8957F; --rd-seen: #948374;
+  --rd-orange: #E0622F; --rd-gold: #EDBE70; --rd-blue: #9DBBC6; --rd-green: #B7C283;
+}
+
+/* ":is(#rd, body)" only makes these rules strong enough to beat RES */
+:is(#rd, body) {
+  &, & .content, & .side, & .footer-parent, & .listing-page, & > .content {
+    background: var(--rd-bg) !important; color: var(--rd-text) !important;
+  }
+
+  /* --- top strip and header --- */
+  & #sr-header-area, & #sr-header-area .sr-list, & #RESShortcutsEditContainer,
+  & #RESShortcutsViewport, & #sr-more-link {
+    background: var(--rd-deep) !important; border-color: var(--rd-plum) !important;
+    color: var(--rd-dim) !important;
+  }
+  & #sr-header-area a { color: var(--rd-dim) !important; }
+  & #sr-header-area a:hover, & #sr-header-area .selected a { color: var(--rd-orange) !important; }
+  & #header { background: var(--rd-deep) !important; border-bottom: 2px solid var(--rd-orange) !important; }
+  & #header .pagename a { color: var(--rd-gold) !important; }
+  & #header .tabmenu li a {
+    background: var(--rd-card) !important; color: var(--rd-dim) !important;
+    border: 0 !important; border-radius: 6px 6px 0 0;
+  }
+  & #header .tabmenu li a:hover { color: var(--rd-text) !important; }
+  & #header .tabmenu li.selected a { background: var(--rd-orange) !important; color: var(--rd-deep) !important; }
+  & #header-bottom-right {
+    background: var(--rd-card) !important; color: var(--rd-dim) !important; border-radius: 8px 0 0 0;
+  }
+  & #header-bottom-right a { color: var(--rd-text) !important; }
+
+  /* --- posts as cards --- */
+  & .thing.link {
+    background: var(--rd-card) !important; border: 1px solid transparent !important;
+    border-radius: 10px; padding: 8px !important; margin: 0 8px 7px 0 !important;
+  }
+  & .thing.link:hover { background: var(--rd-hover) !important; }
+  & .thing.link { display: flow-root; } /* cards stop at the sidebar */
+  & .thing.link.RES-keyNav-activeThing,
+  & .thing.link:has(> .entry.RES-keyNav-activeElement) {
+    background: var(--rd-hover) !important; border-color: var(--rd-orange) !important;
+  }
+  & .RES-keyNav-activeElement, & .RES-keyNav-activeElement .entry,
+  & .RES-keyNav-activeElement .md-container, & .RES-keyNav-activeElement .md {
+    background: transparent !important; border-color: transparent !important; outline: 0 !important;
+  }
+  & .thing .title a.title { color: var(--rd-text) !important; }
+  & .thing .title a.title:visited, & .thing.visited .title a.title { color: var(--rd-seen) !important; }
+  & .thing .title a.title:hover { color: var(--rd-gold) !important; }
+  & .link .rank, & .domain, & .domain a, & .tagline, & .tagline time { color: var(--rd-dim) !important; }
+  & .tagline a { color: var(--rd-blue) !important; }
+  & .tagline a.moderator { color: var(--rd-green) !important; }
+  & .flat-list.buttons li a { color: var(--rd-dim) !important; }
+  & .flat-list.buttons li a:hover { color: var(--rd-orange) !important; }
+  & .thumbnail { border-radius: 7px; overflow: hidden; }
+  & .thumbnail img { border-radius: 7px; }
+  & .linkflairlabel, & .flair { border-radius: 5px !important; filter: saturate(.65); }
+
+  /* --- votes --- */
+  & .midcol .score { color: var(--rd-dim) !important; }
+  & .midcol.likes .score { color: var(--rd-orange) !important; }
+  & .midcol.dislikes .score { color: var(--rd-blue) !important; }
+
+  /* --- sidebar, buttons, search --- */
+  & .side a { color: var(--rd-blue) !important; }
+  & .side .titlebox, & .side .sidecontentbox .content, & .side .linkinfo, & .side .account-activity-box {
+    background: transparent !important; border-color: var(--rd-plum) !important;
+  }
+  & .side .morelink, & .side .sidebox.create .spacer, & .side .sidebox {
+    background: var(--rd-card) !important; border: 1px solid var(--rd-plum) !important; border-radius: 8px;
+  }
+  & .side .morelink { background-image: none !important; }
+  & .side .morelink .nub { display: none !important; }
+  & .side .morelink a { color: var(--rd-gold) !important; }
+  & .side .morelink:hover { background: var(--rd-orange) !important; }
+  & .side .morelink:hover a { color: var(--rd-deep) !important; }
+  & input[type="text"], & textarea {
+    background: var(--rd-deep) !important; color: var(--rd-text) !important;
+    border: 1px solid var(--rd-plum) !important; border-radius: 7px;
+  }
+  & input[type="text"]:focus, & textarea:focus { border-color: var(--rd-orange) !important; outline: 0 !important; }
+  & .drop-choices { background: var(--rd-card) !important; border-color: var(--rd-plum) !important; }
+  & .drop-choices a { color: var(--rd-text) !important; }
+  & .drop-choices a:hover { background: var(--rd-plum) !important; }
+
+  /* --- comments --- */
+  & .commentarea .comment {
+    background: var(--rd-card) !important; border: 0 !important;
+    border-left: 2px solid var(--rd-plum) !important; border-radius: 6px;
+  }
+  & .commentarea .comment .comment { background: var(--rd-bg) !important; }
+  & .commentarea .comment .comment .comment { background: var(--rd-card) !important; }
+  & .commentarea .comment .comment .comment .comment { background: var(--rd-bg) !important; }
+  & .commentarea .comment:hover { border-left-color: var(--rd-orange) !important; }
+  & .md, & .md p, & .md li, & .md h1, & .md h2, & .md h3 { color: var(--rd-text) !important; }
+  & .md a { color: var(--rd-blue) !important; }
+  & .md blockquote { border-left: 3px solid var(--rd-orange) !important; color: var(--rd-dim) !important; }
+  & .md blockquote p { color: var(--rd-dim) !important; }
+  & .md code, & .md pre { background: var(--rd-deep) !important; color: var(--rd-gold) !important; border-color: var(--rd-plum) !important; }
+  & .link .usertext-body .md { background: var(--rd-deep) !important; border-color: var(--rd-plum) !important; border-radius: 8px; }
+  & .tagline a.submitter { background: var(--rd-orange) !important; color: var(--rd-deep) !important; border-radius: 4px; }
+
+  /* --- v2 cleanup --- */
+  & #header-img.default-header {
+    background: none !important; width: auto !important; height: auto !important;
+    font-size: 0 !important; text-indent: 0 !important; padding: 0 12px 2px 10px;
+  }
+  & #header-img.default-header::after {
+    content: "reddit"; font: 700 26px/34px Verdana, sans-serif; letter-spacing: -1px; color: var(--rd-text);
+  }
+  & #RESShortcutsEditContainer, & #RESShortcutsEditContainer * {
+    background: var(--rd-deep) !important; color: var(--rd-dim) !important; border-color: transparent !important;
+  }
+  & #RESShortcutsEditContainer *:hover { color: var(--rd-orange) !important; }
+  & .arrow { filter: brightness(1.7); }
+  & .expando-button { filter: sepia(.4) brightness(.75); }
+  & .thumbnail.self, & .thumbnail.default { filter: sepia(.4) brightness(.75); }
+  & .commentarea > .usertext, & .commentarea > form, & .commentarea > .menuarea,
+  & .commentarea .panestack-title, & .sitetable, & .side .titlebox {
+    background: transparent !important; border-color: var(--rd-plum) !important;
+  }
+  & .panestack-title .title { color: var(--rd-gold) !important; }
+  & .usertext .bottom-area a { color: var(--rd-blue) !important; }
+  & .usertext-buttons button, & .btn {
+    background: var(--rd-plum) !important; color: var(--rd-text) !important;
+    border: 0 !important; border-radius: 6px; padding: 5px 12px;
+  }
+  & .usertext-buttons button:hover, & .btn:hover { background: var(--rd-orange) !important; color: var(--rd-deep) !important; }
+  & input[type="checkbox"] { accent-color: var(--rd-orange); }
+
+  /* leftover grey behind open posts and sidebar text */
+  & .thing.link .entry, & .thing.link .expando, & .res-expando-box { background-color: transparent !important; }
+  & .side .titlebox :is(h1, h2, h3, h4, h5, p, ul, ol, li, form, .md, .usertext-body, .tagline, .flairtoggle) {
+    background-color: transparent !important;
+  }
+}

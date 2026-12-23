@@ -41,3 +41,10 @@ The logo path in `fastfetch/config.jsonc` is absolute; the script fixes it.
 | Popup highlight / text | `#5A3A40` / `#F3EAD6` |
 
 `about:config`: `ui.textSelectDisabledBackground` = `#5A3A40`, `browser.newtabpage.activity-stream.showSearch` = `false`
+
+## Reddit (old Reddit + RES)
+
+`reddit/retro-dusk.css` is a RES snippet. Turn on RES night mode, then paste the file into
+RES settings > Stylesheet Loader as a snippet that applies everywhere.
+
+It lives inside RES, so `sync` and `install` do not touch it. After editing it in RES, copy it back here by hand.
