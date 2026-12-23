@@ -21,3 +21,6 @@ doskey grep=grep --color=auto $*
 doskey clear=cls
 doskey pwd=cd
 doskey ..=cd ..
+
+rem Back up configs to GitHub. Not called sync, because Git ships a tool with that name.
+doskey dots="%USERPROFILE%\repos\dotfiles\windows\sync.cmd"
