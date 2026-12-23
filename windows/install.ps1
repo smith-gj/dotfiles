@@ -5,7 +5,8 @@ $here = $PSScriptRoot
 
 $apps = 'DEVCOM.JetBrainsMonoNerdFont', 'Starship.Starship', 'chrisant996.Clink',
         'Fastfetch-cli.Fastfetch', 'aristocratos.btop4win', 'karlstav.cava', 'Microsoft.PowerToys',
-        'Git.Git', 'eza-community.eza'
+        'Git.Git', 'eza-community.eza', 'sxyazi.yazi', 'ajeetdsouza.zoxide', 'junegunn.fzf',
+        'sharkdp.fd', 'BurntSushi.ripgrep.MSVC', '7zip.7zip'
 foreach ($a in $apps) { winget install -e --id $a --accept-source-agreements --accept-package-agreements }
 
 function Put($from, $to) {
@@ -20,6 +21,9 @@ Put 'cava\config'            "$HOME\.config\cava\config"
 Put 'clink\clink_settings'   "$env:LOCALAPPDATA\clink\clink_settings"
 Put 'clink\starship.lua'     "$env:LOCALAPPDATA\clink\starship.lua"
 Put 'clink\clink_start.cmd' "$env:LOCALAPPDATA\clink\clink_start.cmd"
+Put 'clink\zoxide.lua'       "$env:LOCALAPPDATA\clink\zoxide.lua"
+Put 'clink\y.cmd'            "$env:LOCALAPPDATA\clink\y.cmd"
+Put 'yazi\theme.toml'        "$HOME\.config\yazi\theme.toml"
 
 Put 'fastfetch\retro.txt'    "$HOME\.config\fastfetch\retro.txt"
 Put 'fastfetch\config.jsonc' "$HOME\.config\fastfetch\config.jsonc"

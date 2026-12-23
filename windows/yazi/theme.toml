@@ -1,0 +1,134 @@
+# Retro Dusk for Yazi. Anything not listed here keeps Yazi's defaults.
+
+[mgr]
+cwd = { fg = "#E0622F", bold = true }
+find_keyword  = { fg = "#EDBE70", bold = true, underline = true }
+find_position = { fg = "#CB9DB5", bold = true }
+marker_copied   = { fg = "#9BA66B", bg = "#9BA66B" }
+marker_cut      = { fg = "#D4553F", bg = "#D4553F" }
+marker_marked   = { fg = "#7F9CA8", bg = "#7F9CA8" }
+marker_selected = { fg = "#EDBE70", bg = "#EDBE70" }
+count_copied    = { fg = "#1D1518", bg = "#9BA66B" }
+count_cut       = { fg = "#1D1518", bg = "#EE7448" }
+count_selected  = { fg = "#1D1518", bg = "#EDBE70" }
+border_style    = { fg = "#5A3A40" }
+
+[tabs]
+active   = { fg = "#1D1518", bg = "#E0622F", bold = true }
+inactive = { fg = "#A8957F", bg = "#33242A" }
+
+[mode]
+normal_main = { fg = "#1D1518", bg = "#E0622F", bold = true }
+normal_alt  = { fg = "#EDBE70", bg = "#33242A" }
+select_main = { fg = "#1D1518", bg = "#EDBE70", bold = true }
+select_alt  = { fg = "#EDBE70", bg = "#33242A" }
+unset_main  = { fg = "#1D1518", bg = "#CB9DB5", bold = true }
+unset_alt   = { fg = "#CB9DB5", bg = "#33242A" }
+
+# The highlighted row
+[indicator]
+parent  = { bg = "#33242A" }
+current = { bg = "#5A3A40", bold = true }
+preview = { underline = true }
+
+[status]
+perm_sep   = { fg = "#5A3A40" }
+perm_type  = { fg = "#B7C283" }
+perm_read  = { fg = "#EDBE70" }
+perm_write = { fg = "#EE7448" }
+perm_exec  = { fg = "#A5C9B5" }
+progress_label  = { fg = "#DDD3BC", bold = true }
+progress_normal = { fg = "#E0622F", bg = "#33242A" }
+progress_error  = { fg = "#EDBE70", bg = "#D4553F" }
+
+[which]
+border = { fg = "#5A3A40" }
+cand      = { fg = "#EDBE70" }
+rest      = { fg = "#A8957F" }
+desc      = { fg = "#DDD3BC" }
+separator_style = { fg = "#5A3A40" }
+
+[confirm]
+border = { fg = "#5A3A40" }
+title  = { fg = "#E0622F", bold = true }
+
+[spot]
+border = { fg = "#5A3A40" }
+title  = { fg = "#E0622F", bold = true }
+tbl_col  = { fg = "#EDBE70" }
+tbl_cell = { fg = "#1D1518", bg = "#E0622F" }
+
+[pick]
+border = { fg = "#5A3A40" }
+active = { fg = "#E0622F", bold = true }
+
+[input]
+border = { fg = "#5A3A40" }
+title  = { fg = "#E0622F" }
+value  = { fg = "#DDD3BC" }
+hint   = { fg = "#A8957F", italic = true }
+
+[cmp]
+border = { fg = "#5A3A40" }
+active = { fg = "#EDBE70", bg = "#5A3A40" }
+
+[tasks]
+border = { fg = "#5A3A40" }
+title  = { fg = "#E0622F" }
+hovered = { fg = "#E0622F", bold = true }
+
+[help]
+border = { fg = "#5A3A40" }
+chord  = { fg = "#EDBE70" }
+action = { fg = "#DDD3BC" }
+hovered = { bg = "#5A3A40", bold = true }
+
+[notify]
+title_info  = { fg = "#B7C283" }
+title_warn  = { fg = "#EDBE70" }
+title_error = { fg = "#EE7448" }
+
+[filetype]
+rules = [
+	{ mime = "**/image/*", fg = "#EDBE70" },
+	{ mime = "**/{audio,video}/*", fg = "#CB9DB5" },
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#EE7448" },
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#A5C9B5" },
+	{ mime = "vfs/{absent,stale}", fg = "#A8957F" },
+	{ url = "*", is = "orphan", bg = "#D4553F" },
+	{ url = "*", is = "exec", fg = "#B7C283" },
+	{ url = "*", is = "dummy", bg = "#D4553F" },
+	{ url = "*/", is = "dummy", bg = "#D4553F" },
+	{ url = "*/", fg = "#DDD3BC", bold = true },
+	{ url = "*", fg = "#DDD3BC" },
+]
+
+[icon]
+prepend_dirs = [
+	{ name = ".config", text = "", fg = "#D9A04E" },
+	{ name = ".git", text = "", fg = "#E0622F" },
+	{ name = ".github", text = "", fg = "#E0622F" },
+	{ name = "Desktop", text = "", fg = "#EDBE70" },
+	{ name = "Documents", text = "", fg = "#EDBE70" },
+	{ name = "Downloads", text = "", fg = "#EDBE70" },
+	{ name = "Library", text = "", fg = "#EDBE70" },
+	{ name = "Movies", text = "", fg = "#CB9DB5" },
+	{ name = "Music", text = "", fg = "#CB9DB5" },
+	{ name = "Pictures", text = "", fg = "#CB9DB5" },
+	{ name = "Videos", text = "", fg = "#CB9DB5" },
+	{ name = "Public", text = "", fg = "#9DBBC6" },
+]
+conds = [
+	{ if = "orphan", text = "", fg = "#D4553F" },
+	{ if = "link", text = "", fg = "#9DBBC6" },
+	{ if = "block", text = "", fg = "#A5C9B5" },
+	{ if = "char", text = "", fg = "#A5C9B5" },
+	{ if = "fifo", text = "", fg = "#A5C9B5" },
+	{ if = "sock", text = "", fg = "#A5C9B5" },
+	{ if = "sticky", text = "", fg = "#A5C9B5" },
+	{ if = "dummy", text = "", fg = "#D4553F" },
+	{ if = "dir & hovered", text = "", fg = "#E0622F" },
+	{ if = "dir", text = "", fg = "#E0622F" },
+	{ if = "exec", text = "", fg = "#B7C283" },
+	{ if = "!dir", text = "", fg = "#DDD3BC" },
+]

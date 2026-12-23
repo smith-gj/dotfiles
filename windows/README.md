@@ -6,10 +6,11 @@ Dark plum, warm cream and burnt orange.
 |---|---|---|
 | `terminal` | Windows Terminal scheme and settings | `%LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState` |
 | `starship` | Prompt | `~\.config` |
-| `clink` | cmd history, colors, Starship hook | `%LOCALAPPDATA%\clink` |
+| `clink` | cmd history, colors, Starship hook, `y` (Yazi) and `z` (zoxide) | `%LOCALAPPDATA%\clink` |
 | `fastfetch` | Config and sun/pyramid logo | `~\.config\fastfetch` |
 | `cava` | Audio visualizer | `~\.config\cava` |
 | `btop` | Config and theme | next to `btop4win.exe` |
+| `yazi` | File manager theme | `~\.config\yazi` (set by `YAZI_CONFIG_HOME` in `clink_start.cmd`) |
 | `fancyzones` | PowerToys window layouts | `%LOCALAPPDATA%\Microsoft\PowerToys\FancyZones` |
 
 `install.cmd` installs the apps and copies everything into place. The file it replaces is kept as `.bak`.
