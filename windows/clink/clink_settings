@@ -18,7 +18,7 @@ color.arginfo = sgr 38;5;172
 
 # name: Argmatcher color
 # type: color
-color.argmatcher = sgr 1;38;5;40
+color.argmatcher = bold bright green
 
 # name: Shell command completions
 # type: color
@@ -42,7 +42,7 @@ color.description = sgr 38;5;39
 
 # name: Doskey completions
 # type: color
-color.doskey = sgr 1;38;5;75
+color.doskey = bold bright yellow
 
 # name: Color for executable command word
 # type: color
