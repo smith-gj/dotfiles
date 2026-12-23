@@ -48,3 +48,14 @@ clink.onfilterinput(function(line)
     if os.isdir(path) then return ' cd /d ' .. quoted(path), false end
     return query('--exclude ' .. quoted(os.getcwd()) .. ' -- ' .. rest), false
 end)
+
+-- Color z and zi like the other aliases, instead of red for "unknown command".
+local colors = clink.classifier(1)
+function colors:classify(commands)
+    for _, command in ipairs(commands) do
+        local word = command.line_state:getword(command.line_state:getcommandwordindex())
+        if word == 'z' or word == 'zi' then
+            command.classifications:classifyword(command.line_state:getcommandwordindex(), 'd')
+        end
+    end
+end
