@@ -43,3 +43,4 @@ if ((Read-Host 'This repo is public. Commit and push these changes? (y/n)') -ne 
 git -C $here commit -m "Sync configs $(Get-Date -Format yyyy-MM-dd)" -- $paths
 if ($LASTEXITCODE) { exit 1 }
 git -C $here push
+if ($LASTEXITCODE) { exit 1 }

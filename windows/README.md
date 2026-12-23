@@ -16,6 +16,7 @@ Dark plum, warm cream and burnt orange.
 The logo path in `fastfetch/config.jsonc` is absolute; the script fixes it.
 
 `sync.cmd` goes the other way: it copies the live configs here, shows the changes, and asks before it commits and pushes.
+`schedule.cmd` sets that up to open every Sunday at 6 PM. Run it once.
 
 ## Colors
 
