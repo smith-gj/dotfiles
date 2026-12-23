@@ -1,0 +1,5 @@
+iframe.yomitan-popup[data-theme=dark] {
+    background-color: #1D1518 !important;
+    border-color: #E0622F !important;
+    border-radius: 8px !important;
+}

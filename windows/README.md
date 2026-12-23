@@ -48,3 +48,15 @@ The logo path in `fastfetch/config.jsonc` is absolute; the script fixes it.
 RES settings > Stylesheet Loader as a snippet that applies everywhere.
 
 It lives inside RES, so `sync` and `install` do not touch it. After editing it in RES, copy it back here by hand.
+
+## 4chan (OneeChan)
+
+Import `oneechan/retro-dusk.json` in OneeChan settings > Themes. Do not commit a full 4chan X or OneeChan
+settings export; it can hold private data.
+
+## Yomitan
+
+Turn on Advanced, then Appearance > Configure custom CSS. `yomitan/popup.css` goes in Popup CSS and
+`yomitan/popup-outer.css` in Popup outer CSS. The popup theme has to be dark.
+
+Like the Reddit theme, these live inside the browser, so `sync` and `install` do not touch them.
