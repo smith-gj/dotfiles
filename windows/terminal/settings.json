@@ -1,0 +1,153 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions":
+    [
+        {
+            "command":
+            {
+                "action": "copy",
+                "singleLine": false
+            },
+            "id": "User.copy.644BA8F2"
+        },
+        {
+            "command": "paste",
+            "id": "User.paste"
+        },
+        {
+            "command":
+            {
+                "action": "splitPane",
+                "split": "auto",
+                "splitMode": "duplicate"
+            },
+            "id": "User.splitPane.A6751878"
+        },
+        {
+            "command": "find",
+            "id": "User.find"
+        }
+    ],
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+    "initialRows": 40,
+    "keybindings":
+    [
+        {
+            "id": "User.copy.644BA8F2",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "User.find",
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "User.paste",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "User.splitPane.A6751878",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "newTabMenu":
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "colorScheme": "Retro Dusk",
+            "cursorShape": "bar",
+            "font":
+            {
+                "cellHeight": "1.2",
+                "face": "JetBrainsMono Nerd Font, JetBrainsMono NF, Cascadia Mono",
+                "size": 11
+            },
+            "opacity": 80,
+            "padding": "14",
+            "scrollbarState": "hidden",
+            "useAcrylic": true
+        },
+        "list":
+        [
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe /k",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            }
+        ]
+    },
+    "schemes":
+    [
+        {
+            "background": "#1D1518",
+            "black": "#2B2024",
+            "blue": "#7F9CA8",
+            "brightBlack": "#8C7B78",
+            "brightBlue": "#9DBBC6",
+            "brightCyan": "#A5C9B5",
+            "brightGreen": "#B7C283",
+            "brightPurple": "#CB9DB5",
+            "brightRed": "#EE7448",
+            "brightWhite": "#F3EAD6",
+            "brightYellow": "#EDBE70",
+            "cursorColor": "#E0622F",
+            "cyan": "#86AB97",
+            "foreground": "#DDD3BC",
+            "green": "#9BA66B",
+            "name": "Retro Dusk",
+            "purple": "#AD7F98",
+            "red": "#D4553F",
+            "selectionBackground": "#5A3A40",
+            "white": "#CFC4AC",
+            "yellow": "#D9A04E"
+        }
+    ],
+    "theme": "Retro Dusk",
+    "themes":
+    [
+        {
+            "name": "Retro Dusk",
+            "tab":
+            {
+                "background": "terminalBackground",
+                "iconStyle": "default",
+                "showCloseButton": "hover",
+                "unfocusedBackground": "#00000000"
+            },
+            "tabRow":
+            {
+                "background": "#171013FF",
+                "unfocusedBackground": "#171013FF"
+            },
+            "window":
+            {
+                "applicationTheme": "dark",
+                "experimental.rainbowFrame": false,
+                "frame": null,
+                "unfocusedFrame": null,
+                "useMica": false
+            }
+        }
+    ]
+}
