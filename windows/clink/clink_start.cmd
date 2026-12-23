@@ -12,10 +12,10 @@ if errorlevel 1 (
   doskey ll=ls -lh --color=auto $*
   doskey la=ls -lah --color=auto $*
 ) else (
-  doskey ls=eza --icons --group-directories-first $*
-  doskey ll=eza -l --icons --group-directories-first --git $*
-  doskey la=eza -la --icons --group-directories-first --git $*
-  doskey lt=eza --tree --level=2 --icons $*
+  doskey ls=eza --icons=auto --group-directories-first $*
+  doskey ll=eza -l --icons=auto --group-directories-first --git $*
+  doskey la=eza -la --icons=auto --group-directories-first --git $*
+  doskey lt=eza --tree --level=2 --icons=auto $*
 )
 doskey grep=grep --color=auto $*
 doskey clear=cls
