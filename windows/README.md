@@ -12,8 +12,10 @@ Dark plum, warm cream and burnt orange.
 | `btop` | Config and theme | next to `btop4win.exe` |
 | `fancyzones` | PowerToys window layouts | `%LOCALAPPDATA%\Microsoft\PowerToys\FancyZones` |
 
-`install.ps1` installs the apps and copies everything into place. The file it replaces is kept as `.bak`.
+`install.cmd` installs the apps and copies everything into place. The file it replaces is kept as `.bak`.
 The logo path in `fastfetch/config.jsonc` is absolute; the script fixes it.
+
+`sync.cmd` goes the other way: it copies the live configs here, shows the changes, and asks before it commits and pushes.
 
 ## Colors
 
