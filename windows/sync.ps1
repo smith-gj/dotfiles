@@ -14,6 +14,7 @@ $files = @{
     'cava\config'                    = "$HOME\.config\cava\config"
     'clink\clink_settings'           = "$env:LOCALAPPDATA\clink\clink_settings"
     'clink\starship.lua'             = "$env:LOCALAPPDATA\clink\starship.lua"
+    'clink\clink_start.cmd'          = "$env:LOCALAPPDATA\clink\clink_start.cmd"
     'fancyzones\custom-layouts.json' = "$env:LOCALAPPDATA\Microsoft\PowerToys\FancyZones\custom-layouts.json"
     'fancyzones\layout-hotkeys.json' = "$env:LOCALAPPDATA\Microsoft\PowerToys\FancyZones\layout-hotkeys.json"
     'fancyzones\settings.json'       = "$env:LOCALAPPDATA\Microsoft\PowerToys\FancyZones\settings.json"
